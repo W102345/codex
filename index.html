@@ -46,14 +46,14 @@
     .tags { display: flex; flex-wrap: wrap; gap: 8px; }
     .tag { border: 1px solid var(--line); border-radius: 99px; padding: 7px 12px; color: var(--muted); font-size: 12px; font-weight: 700; }
     .tag:first-child { background: var(--lime); border-color: var(--lime); color: var(--ink); }
-    .feature { background: var(--dark); color: #f9faf5; padding: 42px; display: grid; grid-template-columns: 1.15fr .85fr; min-height: 356px; position: relative; overflow: hidden; }
-    .feature:after { content: "01"; position: absolute; right: 22px; bottom: -35px; color: rgba(213,251,104,.12); font: bold 210px/1 Georgia,serif; }
+    .feature { background: linear-gradient(90deg, rgba(9,24,37,.96) 0%, rgba(13,37,55,.88) 43%, rgba(22,34,62,.23) 100%), url('aemis-gacha.jpg') center / cover; color: #f9faf5; padding: 42px; display: grid; grid-template-columns: 1.15fr .85fr; min-height: 356px; position: relative; overflow: hidden; isolation: isolate; }
+    .feature:after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 76% 34%, rgba(247,139,187,.26), transparent 31%), linear-gradient(120deg, transparent 54%, rgba(116,232,255,.2)); mix-blend-mode: screen; }
     .feature-info { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; }
     .feature .tag { border-color: rgba(255,255,255,.25); color: #dce4dc; }
     .feature h2 { max-width: 580px; font-family: Georgia, serif; font-size: clamp(32px, 4vw, 54px); letter-spacing: -.05em; line-height: 1.03; margin: 24px 0; }
     .read { margin-top: auto; border-bottom: 2px solid var(--lime); padding-bottom: 5px; color: var(--lime); font-weight: 800; font-size: 13px; }
     .feature-art { position: relative; z-index: 1; display: grid; place-items: center; }
-    .window { width: min(100%, 345px); padding: 16px; border-radius: 9px; background: #f2eee7; box-shadow: 14px 14px 0 var(--orange); color: var(--ink); transform: rotate(3deg); }
+    .window { width: min(100%, 345px); padding: 16px; border-radius: 9px; background: rgba(242,238,231,.92); box-shadow: 14px 14px 0 var(--orange); color: var(--ink); transform: rotate(3deg); }
     .window-head { display: flex; gap: 5px; margin-bottom: 18px; }
     .window-head span { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }.window-head span:nth-child(2){background:#f6c34a}.window-head span:nth-child(3){background:#88bf62}
     .code-line { height: 8px; margin: 9px 0; border-radius: 8px; background: #d2d0ca; }.code-line:nth-child(3n){width:65%;background:var(--blue)}.code-line:nth-child(2n){width:83%;background:#e6c456}
@@ -79,7 +79,7 @@
       <div><div class="eyebrow"><span class="dot"></span> personal tech journal</div><h1>把复杂的技术，<br>写得<em>简单又有趣。</em></h1><p class="intro">Hi，我是 Clare。一名喜欢做产品的前端工程师。在这里记录代码、设计、效率工具和那些让我豁然开朗的工作瞬间。</p></div>
       <aside class="hero-side" id="about"><p>“保持好奇，<br>认真地创造。”</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Design</span><span class="tag">AI &amp; Tools</span><span class="tag">Life</span></div></aside>
     </section>
-    <article class="feature"><div class="feature-info"><span class="tag">FEATURED · 工程化</span><h2>从「能跑」到「好用」：我重构个人项目的 5 个决定</h2><a class="read" href="#articles">阅读这篇文章 →</a></div><div class="feature-art"><div class="window"><div class="window-head"><span></span><span></span><span></span></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div></div></div></article>
+    <article class="feature"><div class="feature-info"><span class="tag">FEATURED · 工程化</span><h2>从「能跑」到「好用」：我重构个人项目的 5 个决定</h2><a class="read" href="#articles">阅读这篇文章 →</a></div><div class="feature-art" aria-hidden="true"></div></article>
   </div>
   <main class="shell" id="articles"><div class="section-heading"><h2>最近发布</h2><span>ALL POSTS / 12</span></div><section class="posts">
     <a class="post" href="#"><span class="post-num">02</span><div><h3>为什么我又回到了「纸笔优先」的工作流</h3><p>在通知与标签页之间，重新找回专注力的几个小方法。</p></div><time class="post-date">2024.06.18</time></a>
